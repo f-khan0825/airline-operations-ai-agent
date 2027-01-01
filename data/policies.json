@@ -1,0 +1,26 @@
+[
+  {
+    "policy_id": "POL-001",
+    "title": "Delayed baggage",
+    "category": "delayed",
+    "text": "For a delayed bag, verify its most recent scan and confirm the customer's delivery preferences. If the bag is located, recommend delivery coordination. If tracing is incomplete, recommend a tracing update. Human approval is required before any customer notification or delivery request."
+  },
+  {
+    "policy_id": "POL-002",
+    "title": "Damaged baggage",
+    "category": "damaged",
+    "text": "For a damaged bag, document the reported damage, request photographs if not already provided, and recommend referral to the baggage claims team. Do not promise compensation. Human approval is required before sending communications or creating a claim."
+  },
+  {
+    "policy_id": "POL-003",
+    "title": "Extended baggage tracing",
+    "category": "unlocated",
+    "text": "For an unlocated bag with no confirmed scan for 72 hours in this fictional workflow, recommend escalation to the tracing specialist team. Do not classify the bag as permanently lost without specialist review. Human approval is required before escalation."
+  },
+  {
+    "policy_id": "POL-004",
+    "title": "Located baggage and delivery",
+    "category": "located",
+    "text": "For a located bag, verify the bag tag and current location, then recommend coordinating pickup or delivery with the customer. Human approval is required before scheduling delivery or sending updates."
+  }
+]

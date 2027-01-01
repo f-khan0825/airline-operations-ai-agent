@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "BAG-1001",
+    "bag_tag": "900001001",
+    "route": "ORD → SFO",
+    "status": "delayed",
+    "hours_since_report": 18,
+    "last_known_location": "ORD transfer facility",
+    "notes": "Bag missed the connecting flight. Customer provided a delivery address."
+  },
+  {
+    "case_id": "BAG-1002",
+    "bag_tag": "900001002",
+    "route": "EWR → ORD",
+    "status": "damaged",
+    "hours_since_report": 4,
+    "last_known_location": "ORD baggage claim",
+    "notes": "Customer reported damage to the bag shell and has photographs."
+  },
+  {
+    "case_id": "BAG-1003",
+    "bag_tag": "900001003",
+    "route": "DEN → IAH",
+    "status": "unlocated",
+    "hours_since_report": 76,
+    "last_known_location": "DEN check-in",
+    "notes": "No confirmed scans after check-in. Tracing team has not found the bag."
+  },
+  {
+    "case_id": "BAG-1004",
+    "bag_tag": "900001004",
+    "route": "ORD → BOS",
+    "status": "located",
+    "hours_since_report": 12,
+    "last_known_location": "BOS baggage services",
+    "notes": "Bag arrived on a later flight and is awaiting delivery coordination."
+  }
+]

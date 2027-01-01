@@ -1,0 +1,18 @@
+# Local environments and credentials
+.venv/
+.env
+.env.*
+!.env.example
+
+# Local workflow database and alternate SQLite data
+state/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Test/build caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
