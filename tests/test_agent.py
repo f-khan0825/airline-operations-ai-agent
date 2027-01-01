@@ -122,3 +122,11 @@ def test_oversized_question_does_not_call_provider(monkeypatch):
     monkeypatch.setattr("app.agent.OpenAIClient", no_client)
     response = TestClient(app).post("/agent/analyze", json={"case_id": "BAG-1001", "question": "x" * 501})
     assert response.status_code == 422
+
+
+def test_azure_live_ai_is_disabled_by_default(monkeypatch):
+    from app.agent import OpenAIClient
+    monkeypatch.setenv("WEBSITE_SITE_NAME", "baggageops-test")
+    monkeypatch.delenv("AIRLINE_ENABLE_LIVE_AI", raising=False)
+    with pytest.raises(AgentError, match="Live AI is disabled"):
+        OpenAIClient()

@@ -100,6 +100,9 @@ def read_setting(name: str, default: str = "") -> str:
 
 class OpenAIClient:
     def __init__(self):
+        # Hosted deployments must explicitly opt in after access control is configured.
+        if os.environ.get("WEBSITE_SITE_NAME") and os.environ.get("AIRLINE_ENABLE_LIVE_AI") != "true":
+            raise AgentError("Live AI is disabled on this hosted deployment.", 503)
         key = read_setting("OPENAI_API_KEY")
         if not key:
             raise AgentError("OpenAI API key is not configured.", 503)

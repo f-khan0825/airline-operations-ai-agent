@@ -141,3 +141,9 @@ The local database and secret files are ignored by Git.
 - This is a local prototype. Before exposing a live hosted version, add access
   control and usage safeguards to avoid unauthorized API usage. Azure deployment
   and production authentication are not yet implemented.
+
+## Deployment preparation
+
+See [Azure deployment instructions](DEPLOYMENT.md) for Linux App Service startup,
+cloud persistence settings and access-control requirements. Live OpenAI requests
+are disabled by default on Azure; enable them only after access is restricted.
